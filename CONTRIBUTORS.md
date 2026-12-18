@@ -8,7 +8,7 @@
 
 ## Tool acknowledgement
 
-Claude is credited as a co-author of repository commits via `Co-authored-by` trailers and is acknowledged in the README badge, which links to its public GitHub achievements page. The GitHub contributor graph is generated from commit authorship and verified email mapping; it cannot be manually assigned by this document, so the displayed contributors depend on whether each co-author identity is recognized by GitHub.
+The latest Mehul-authored attribution update carries both `Co-authored-by: Manus <dev-agent@manus.ai>` and `Co-authored-by: Claude <noreply@anthropic.com>`. GitHub maps those identities to the `manus-agent` and `claude` profiles when displaying the commit avatar row beside Mehul's profile. GitHub controls contributor-graph display based on account/email recognition; logos in the README or docs page do not alter that generated row.
 
 ## Visual acknowledgements
 
