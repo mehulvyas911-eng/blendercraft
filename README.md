@@ -54,7 +54,7 @@ This repository contains agent instructions and client configuration examples. I
 
 ## Acknowledgements
 
-Maintained by [Mehul Vyas](https://github.com/mehulvyas911-eng). Developed with AI-tool assistance from Manus and Claude; this acknowledgement does not claim either service's GitHub account authored commits or endorsed the project. See [CONTRIBUTORS.md](CONTRIBUTORS.md). The Claude badge links to its public achievements page and is not a contributor badge.
+Maintained by [Mehul Vyas](https://github.com/mehulvyas911-eng). Built with AI co-authorship from Manus and Claude, credited via `Co-authored-by` commit trailers; this acknowledgement does not claim either service's GitHub account endorsed the project. See [CONTRIBUTORS.md](CONTRIBUTORS.md). The Claude badge links to its public achievements page.
 
 ## License
 
