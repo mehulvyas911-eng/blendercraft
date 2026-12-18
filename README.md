@@ -43,6 +43,7 @@ The router scopes work to the request: blockout and inspect first, detail only a
 - [Setup and client configuration](docs/SETUP.md)
 - [Quick start prompts](QUICKSTART.md)
 - [Security notes](docs/SECURITY.md)
+- [Free SEO and indexing workflow](docs/SEO.md)
 - [Contributor and AI-tool acknowledgement](CONTRIBUTORS.md)
 - [Documentation site](site/index.html)
 
