@@ -46,7 +46,7 @@ The router scopes work to the request: blockout and inspect first, detail only a
 - [Free SEO and indexing workflow](docs/SEO.md)
 - [Free discovery and marketing plan](docs/MARKETING.md)
 - [Contributor and AI-tool acknowledgement](CONTRIBUTORS.md)
-- [Documentation site](site/index.html)
+- [Live documentation site](https://mehulvyas911-eng.github.io/blendercraft/)
 
 ## Connection and scope
 

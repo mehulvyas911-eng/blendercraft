@@ -1,12 +1,12 @@
 # Free SEO workflow
 
-BlenderCraft's docs homepage is a static, content-bearing HTML page with descriptive title/description, Open Graph and Twitter preview data, JSON-LD CreativeWork metadata, responsive markup and a compressed hero asset. A canonical URL and sitemap are intentionally absent while the GitHub Pages URL returns 404; emitting a canonical or sitemap entry for an unpublished origin would be misleading. The repository README remains publicly reachable on GitHub.
+BlenderCraft's docs homepage is a live static page with descriptive title/description, Open Graph and Twitter preview data, JSON-LD CreativeWork metadata, responsive markup, a compressed hero asset, a self-referencing canonical, and a one-page sitemap. The canonical origin is `https://mehulvyas911-eng.github.io/blendercraft/`.
 
 ## Make the site crawlable
 
-In the repository, open **Settings → Pages** and choose **GitHub Actions** as the publishing source. The workflow in `.github/workflows/pages.yml` is ready to deploy `site/`. Verify that the public Pages URL returns HTTP 200 before configuring canonical URLs or submitting the site to search engines. GitHub's workflow-based Pages publishing must be enabled for the repository by an account with the appropriate permissions.
+GitHub Pages is enabled with **GitHub Actions** as the publishing source. The custom workflow in `.github/workflows/pages.yml` deploys `site/`; the generated root-Jekyll starter workflow has been removed to prevent it replacing the designed homepage. The latest custom deployment succeeded, and the public homepage, hero image, `robots.txt`, and `sitemap.xml` return HTTP 200.
 
-Once the public site is live, use its exact URL consistently. Add a self-referencing canonical, `og:url`, sitemap and robots.txt that reference only live indexable URLs. For this one-page site, include the home page in the sitemap; keep repository docs discoverable through the homepage links and README. Do not set `noindex` on public docs.
+Use the exact public URL consistently. The page now has a self-referencing canonical and `og:url`; the sitemap contains only the live homepage. The deployed `robots.txt` allows `OAI-SearchBot` and `Claude-SearchBot` and currently allows all user agents. That wildcard also allows training crawlers such as `GPTBot` and `ClaudeBot`; change it only if the owner prefers to opt out of training access. Do not set `noindex` on public docs.
 
 ## Free diagnostic tools
 
@@ -20,7 +20,7 @@ Once the public site is live, use its exact URL consistently. Add a self-referen
 | [Schema.org Validator](https://validator.schema.org/) | Validate JSON-LD vocabulary and shape | Free; can inspect a live page or markup |
 | [W3C Nu HTML Checker](https://validator.w3.org/nu/) | Catch malformed HTML and document structure errors | Free; accepts a URL or source |
 
-Search Console and Bing are not connected to this repository, so no ownership verification, sitemap submission, indexing request, or search-performance read has been performed. A sitemap improves URL discovery but does not guarantee crawling or indexing. Rankings depend on relevance, competition, links, site history, and search-engine evaluation; no score or setup can guarantee a top position.
+Search Console and Bing are not connected to this repository, so no ownership verification, sitemap submission, indexing request, or search-performance read has been performed. The live Nu HTML Checker returned zero messages. The [December 18 mobile PageSpeed report](https://pagespeed.web.dev/analysis/https-mehulvyas911-eng-github-io-blendercraft/gaun7t64fz2myc8tcc7ykd?form_factor=mobile) scored 100 for Performance, Accessibility, Best Practices, and SEO; field data was unavailable. A sitemap improves URL discovery but does not guarantee crawling or indexing. Rankings depend on relevance, competition, links, site history, and search-engine evaluation; no score or setup can guarantee a top position.
 
 ## On-page direction
 
