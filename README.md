@@ -9,6 +9,16 @@
   <a href="https://github.com/claude?tab=achievements"><img alt="Claude GitHub achievements" src="https://img.shields.io/badge/Claude-GitHub%20profile-cc785c.svg"></a>
 </p>
 
+<p align="center"><strong>Project maintainer &amp; AI collaborators</strong></p>
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://github.com/mehulvyas911-eng"><img src="assets/mehul-avatar.png" width="56" height="56" alt="Mehul Vyas personal logo from his GitHub profile"><br><strong>Mehul Vyas</strong><br><sub>Project maintainer</sub></a></td>
+    <td align="center"><img src="assets/manus-mark.png" width="56" height="56" alt="Manus logo"><br><strong>Manus</strong><br><sub>AI collaborator</sub></td>
+    <td align="center"><a href="https://claude.ai"><img src="assets/claude-mark.png" width="56" height="56" alt="Claude logo"><br><strong>Claude</strong><br><sub>AI collaborator</sub></a></td>
+  </tr>
+</table>
+<p align="center"><sub>Logos identify the maintainer and AI tools used; no endorsement or sponsorship is implied.</sub></p>
+
 ![BlenderCraft technical art hero](assets/hero-workbench.png)
 
 > BlenderCraft is an original, compact skill pack inspired by the problem space of [arjun988/blender-skills](https://github.com/arjun988/blender-skills). It does not copy that repository's skill content. BlenderCraft provides a central art director and focused production playbooks.

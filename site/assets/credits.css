@@ -1,0 +1,10 @@
+.credit-band{padding:38px 0 48px;border-bottom:1px solid var(--line)}
+.credit-heading{margin:0 0 16px;color:var(--muted);font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.credit-grid{display:flex;flex-wrap:wrap;gap:12px}
+.credit-card{display:flex;align-items:center;gap:12px;min-width:190px;padding:12px 15px;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+.credit-card img{width:46px;height:46px;object-fit:contain;border-radius:50%;background:#fff}
+.credit-card .manus-mark{padding:4px}
+.credit-card strong{display:block;font-size:14px}
+.credit-card small{display:block;color:var(--muted);font-size:12px}
+.credit-note{margin:12px 0 0;color:var(--muted);font-size:12px}
+@media(max-width:520px){.credit-grid{display:grid;grid-template-columns:1fr}.credit-card{min-width:0}}
